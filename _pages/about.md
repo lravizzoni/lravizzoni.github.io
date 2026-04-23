@@ -18,6 +18,6 @@ My work explores the intersection of **Economics and Public Policy** to shed lig
     <li class="field-tag">Economics of Parenting</li>
     <li class="field-tag">Development Economics</li>
     <li class="field-tag">Political Economy</li>
-    <li class="field-tag">Culture</li>
+    <li class="field-tag">Culture, Religion and Norms</li>
   </ul>
 </div>
