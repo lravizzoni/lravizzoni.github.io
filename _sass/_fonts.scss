@@ -1,0 +1,30 @@
+/* ==========================================================================
+   SELF-HOSTED FONTS
+   Lora (serif body) + Raleway (sans headings/labels), latin subset,
+   variable weight axis. Downloaded from Google Fonts, served locally for
+   speed and privacy (no third-party CDN request).
+   ========================================================================== */
+
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/lora.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lora";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/lora-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/assets/fonts/raleway.woff2") format("woff2");
+}

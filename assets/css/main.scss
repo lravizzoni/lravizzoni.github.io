@@ -15,6 +15,9 @@
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
     "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
+    "fonts",
+    "tokens",
+
     "include/mixins",
     "vendor/susy/susy",
 
