@@ -1,0 +1,165 @@
+/* ==========================================================================
+   COMPONENTS
+   ========================================================================== */
+
+/* ----- Buttons ----- */
+.btn {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--accent);
+  background: none;
+  border: 1px solid var(--tag-border);
+  border-radius: var(--radius);
+  padding: 0.4em 0.85em;
+  margin: 0.25em 0.4em 0.25em 0;
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+}
+.btn:hover { border-color: var(--accent); background: var(--accent-weak); color: var(--accent-hover); }
+.btn--small { font-size: 0.72rem; padding: 0.32em 0.7em; }
+.btn--primary { border-color: var(--accent); }
+.btn--inverse { color: var(--muted); }
+.btn--inverse:hover { color: var(--accent-hover); }
+
+/* ----- Research-area tags ----- */
+.about__section { margin-top: var(--space-xl); }
+.about__section h4 {
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: var(--space-s);
+}
+.field-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.field-tag {
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+  background: var(--accent-weak);
+  border: 1px solid var(--tag-border);
+  border-radius: var(--radius);
+  padding: 0.28em 0.75em;
+}
+
+/* ----- Section headings with monospaced index (publications categories) -----
+   Auto-numbered via CSS counters so no Liquid index is needed. */
+.archive { counter-reset: section; }
+.archive > h2 {
+  counter-increment: section;
+  display: flex;
+  align-items: baseline;
+  gap: 0.7em;
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin: var(--space-2xl) 0 var(--space-m);
+  padding-bottom: var(--space-2xs);
+  border-bottom: 1px solid var(--border);
+}
+.archive > h2:first-of-type { margin-top: var(--space-s); }
+.archive > h2::before {
+  content: counter(section, decimal-leading-zero);
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--accent);
+}
+.archive > h2 + hr { display: none; }
+
+/* ----- Publication / teaching cards (left-accent list) ----- */
+.archive__item {
+  position: relative;
+  padding: var(--space-s) 0 var(--space-s) var(--space-m);
+  margin-bottom: var(--space-2xs);
+  border-left: 2px solid var(--border);
+  transition: border-color var(--transition);
+}
+.archive__item:hover { border-left-color: var(--accent); }
+
+.archive__item-title {
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  letter-spacing: -0.005em;
+  margin: 0 0 var(--space-3xs);
+}
+.archive__item-title a { color: var(--text); text-decoration: none; }
+.archive__item-title a:hover { color: var(--accent); }
+.archive__item-title .fa,
+.archive__item-title .fas { font-size: 0.85em; color: var(--muted); margin-left: 0.3em; }
+
+/* venue + year meta line (first paragraph of the card) */
+.archive__item > p {
+  margin: 0 0 var(--space-2xs);
+  font-size: var(--step--1);
+  line-height: 1.55;
+}
+.archive__item > p:first-of-type {
+  font-family: var(--font-sans);
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+.archive__item-excerpt { color: var(--text); }
+
+/* ----- Sidebar author card (baseline; refined in the sidebar commit) ----- */
+.sidebar { font-family: var(--font-sans); }
+.author__avatar img {
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.author__name {
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: var(--space-s) 0 0;
+}
+.author__pronouns { font-size: var(--step--1); color: var(--muted); margin: 0; }
+.author__bio {
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 600;
+  margin: var(--space-3xs) 0 0;
+}
+.author__urls-wrapper > .btn { display: none; } /* dead "Follow" button */
+.author__urls {
+  list-style: none;
+  margin: var(--space-m) 0 0;
+  padding: 0;
+  font-size: var(--step--1);
+}
+.author__urls li { margin: 0.45em 0; }
+.author__urls a { color: var(--muted); text-decoration: none; }
+.author__urls a:hover { color: var(--accent); }
+.author__urls .fa, .author__urls .fab, .author__urls .fas, .author__urls .ai {
+  color: var(--accent);
+  width: 1.2em;
+  margin-right: 0.5em;
+  text-align: center;
+}
+.author__desktop { color: var(--muted); }

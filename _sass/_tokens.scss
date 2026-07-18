@@ -25,6 +25,8 @@
   --code-bg:       #2a2420;
   --selection:     rgba(224, 124, 87, 0.24);
   --shadow:        0 1px 2px rgba(0, 0, 0, 0.4);
+  --accent-line:   rgba(224, 124, 87, 0.45);   /* link underlines, hairlines */
+  --tag-border:    rgba(224, 124, 87, 0.40);
 }
 
 :root {
@@ -42,6 +44,8 @@
   --code-bg:       #f2efe9;
   --selection:     rgba(155, 69, 32, 0.15);
   --shadow:        0 1px 2px rgba(58, 51, 48, 0.10);
+  --accent-line:   rgba(155, 69, 32, 0.38);    /* link underlines, hairlines */
+  --tag-border:    rgba(155, 69, 32, 0.35);
 
   /* ----- Type families ----- */
   --font-serif: "Lora", Georgia, "Times New Roman", serif;

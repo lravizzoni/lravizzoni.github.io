@@ -1,0 +1,22 @@
+/* ==========================================================================
+   SYNTAX HIGHLIGHTING  (minimal, restrained — Rouge classes)
+   ========================================================================== */
+
+.highlight, figure.highlight { margin-bottom: var(--space-m); }
+.highlight pre { margin: 0; }
+.highlight { color: var(--text); }
+
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cd {
+  color: var(--muted);
+  font-style: italic;
+}
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt {
+  color: var(--accent);
+}
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd {
+  color: var(--accent-hover);
+}
+.highlight .nf, .highlight .nc, .highlight .nn { color: var(--text); font-weight: 600; }
+.highlight .mi, .highlight .mf, .highlight .m { color: var(--muted); }
+.highlight .o, .highlight .p { color: var(--text); }
+.highlight .err { color: inherit; background: none; }
