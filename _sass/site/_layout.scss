@@ -72,8 +72,10 @@
   padding: var(--space-2xl) var(--space-m) var(--space-3xl);
 }
 
+#content { min-width: 0; }
+
 .page,
-.archive { min-width: 0; max-width: var(--measure); }
+.archive { max-width: var(--measure); }
 
 .page__title {
   font-size: var(--step-3);
