@@ -1,18 +1,14 @@
 ---
 layout: archive
-title: "Publications"
+title: "Research"
 permalink: /publications/
 author_profile: true
+description: "Publications, policy work, and work in progress by Lorenzo Ravizzoni."
 ---
 
 {% include base_path %}
 
-{% if site.author.googlescholar %}
-<div class="wordwrap">
-You can also find my articles on 
-<a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.
-</div>
-{% endif %}
+<p class="page-intro">I apply microeconometric and structural methods to questions in the economics of education, development, and political economy. Selected work is listed below.{% if site.author.googlescholar %} A full list lives on my <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>.{% endif %}</p>
 
 {% assign pubs = site.publications | sort: "date" | reverse %}
 
@@ -25,7 +21,6 @@ You can also find my articles on
     {% if posts_in_category.size > 0 %}
 
       <h2>{{ category[1].title }}</h2>
-      <hr />
 
       {% for post in posts_in_category %}
         {% include archive-single.html %}
