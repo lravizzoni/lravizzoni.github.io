@@ -2,6 +2,20 @@
    COMPONENTS
    ========================================================================== */
 
+/* ----- Icons ----- */
+.icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.14em;
+  flex: none;
+}
+
+.theme-icon { display: inline-flex; }
+.theme-icon--moon { display: none; }
+:root[data-theme="dark"] .theme-icon--sun { display: none; }
+:root[data-theme="dark"] .theme-icon--moon { display: inline-flex; }
+
 /* ----- Buttons ----- */
 .btn {
   display: inline-block;
@@ -153,13 +167,12 @@
   padding: 0;
   font-size: var(--step--1);
 }
-.author__urls li { margin: 0.45em 0; }
-.author__urls a { color: var(--muted); text-decoration: none; }
-.author__urls a:hover { color: var(--accent); }
-.author__urls .fa, .author__urls .fab, .author__urls .fas, .author__urls .ai {
-  color: var(--accent);
-  width: 1.2em;
-  margin-right: 0.5em;
-  text-align: center;
+.author__urls li {
+  display: flex;
+  align-items: center;
+  margin: 0.5em 0;
+  color: var(--muted);
 }
-.author__desktop { color: var(--muted); }
+.author__urls a { display: inline-flex; align-items: center; color: var(--muted); text-decoration: none; }
+.author__urls a:hover { color: var(--accent); }
+.author__urls .icon { color: var(--accent); margin-right: 0.6em; }

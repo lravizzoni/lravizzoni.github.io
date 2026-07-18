@@ -11,7 +11,8 @@
       {% endfor %}
       <li>
         <button id="theme-toggle" type="button" aria-label="Switch colour theme">
-          <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+          <span class="theme-icon theme-icon--sun">{% include icons/sun.svg %}</span>
+          <span class="theme-icon theme-icon--moon">{% include icons/moon.svg %}</span>
         </button>
       </li>
     </ul>

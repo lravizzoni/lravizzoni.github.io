@@ -19,9 +19,6 @@
 
       {% if post.paperurl %}
         <a href="{{ post.paperurl }}">{{ title }}</a>
-        <a href="{{ post.paperurl }}" title="Download PDF">
-          <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-        </a>
       {% else %}
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}

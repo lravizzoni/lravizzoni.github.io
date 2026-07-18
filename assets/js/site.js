@@ -1,12 +1,12 @@
 /* Theme toggle: light <-> dark, persisted to localStorage["theme"].
-   The no-flash <head> script has already applied the correct theme before
-   first paint; this only wires the control and keeps the icon in sync. */
+   The no-flash <head> script applies the correct theme before first paint;
+   the sun/moon icon swap is handled in CSS off [data-theme]. This only wires
+   the button and keeps the accessible label in sync. */
 (function () {
   "use strict";
 
   var root = document.documentElement;
   var toggle = document.getElementById("theme-toggle");
-  var icon = document.getElementById("theme-icon");
 
   function currentTheme() {
     var attr = root.getAttribute("data-theme");
@@ -16,10 +16,6 @@
 
   function apply(theme) {
     root.setAttribute("data-theme", theme);
-    if (icon) {
-      icon.classList.toggle("fa-moon", theme === "dark");
-      icon.classList.toggle("fa-sun", theme !== "dark");
-    }
     if (toggle) {
       toggle.setAttribute("aria-label",
         theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
