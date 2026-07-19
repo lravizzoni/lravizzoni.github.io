@@ -166,6 +166,9 @@ exclude:
   - README
   - tmp
   - vendor
+  - markdown_generator
+  - scripts
+  - bin
 keep_files:
   - .git
   - .svn
