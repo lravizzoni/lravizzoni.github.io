@@ -1,0 +1,104 @@
+/* ==========================================================================
+   BASE  (elements + typography)
+   ========================================================================== */
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  font-size: var(--step-0);
+  line-height: var(--leading);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1;
+}
+
+::selection { background: var(--selection); }
+
+/* ----- Headings ----- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  letter-spacing: -0.011em;
+  color: var(--text);
+}
+h1 { font-size: var(--step-3); }
+h2 { font-size: var(--step-2); }
+h3 { font-size: var(--step-1); font-weight: 600; }
+h4 { font-size: var(--step-0); font-weight: 600; letter-spacing: 0; }
+
+/* ----- Flow ----- */
+p, ul, ol, blockquote, figure, pre, table, dl { margin-bottom: var(--space-m); }
+h1, h2, h3, h4 { margin-bottom: var(--space-s); }
+* + h2, * + h3 { margin-top: var(--space-xl); }
+
+/* ----- Links ----- */
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+  text-decoration-color: var(--accent-line);
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+
+strong, b { font-weight: 600; }
+em, i, cite { font-style: italic; }
+
+/* ----- Lists ----- */
+ul, ol { padding-left: 1.25em; }
+li + li { margin-top: 0.3em; }
+li > ul, li > ol { margin-top: 0.3em; margin-bottom: 0; }
+
+/* ----- Blockquote ----- */
+blockquote {
+  border-left: 2px solid var(--accent);
+  padding-left: var(--space-m);
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ----- Rules ----- */
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: var(--space-xl) 0;
+}
+
+/* ----- Code ----- */
+code, kbd, samp { font-family: var(--font-mono); font-size: 0.9em; }
+:not(pre) > code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.08em 0.36em;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-s) var(--space-m);
+  overflow-x: auto;
+}
+pre code { background: none; border: 0; padding: 0; font-size: 0.85em; }
+
+/* ----- Media ----- */
+figure img { border-radius: var(--radius); }
+figcaption { font-size: var(--step--1); color: var(--muted); margin-top: var(--space-2xs); }
+
+/* ----- Tables ----- */
+table { width: 100%; border-collapse: collapse; font-size: var(--step--1); }
+th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-family: var(--font-sans); font-weight: 600; }
+
+/* ----- Focus ----- */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 1px; }
+:focus:not(:focus-visible) { outline: none; }

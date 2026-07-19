@@ -1,0 +1,14 @@
+{% include base_path %}
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name | default: site.title }}</p>
+    <ul class="site-footer__links">
+      {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
+      {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}" rel="me">Scholar</a></li>{% endif %}
+      {% if site.author.orcid %}<li><a href="{{ site.author.orcid }}" rel="me">ORCID</a></li>{% endif %}
+      {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}" rel="me">GitHub</a></li>{% endif %}
+      {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" rel="me">LinkedIn</a></li>{% endif %}
+    </ul>
+    <p class="site-footer__colophon">Built with Jekyll. Set in Lora &amp; Raleway.</p>
+  </div>
+</footer>

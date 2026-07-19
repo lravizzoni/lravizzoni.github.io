@@ -2,43 +2,20 @@
 ---
 
 /*
- * This file controls what is imported from /_sass
- *
- * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * Entry point for the stylesheet. Imports a small, self-contained system
+ * built on design tokens (no Susy, no Breakpoint, no framework grid).
+ * The first two lines above are required by Jekyll.
  */
 
 @import
-    "vendor/breakpoint/breakpoint",
+    "fonts",
+    "tokens",
 
-    "themes",
-    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
-    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
-
-    "include/mixins",
-    "vendor/susy/susy",
-
-    "layout/reset",
-    "layout/base",
-
-    "include/utilities",
-    "layout/tables",
-    "layout/buttons",
-    "layout/notices",
-    "layout/masthead",
-    "layout/navigation",
-    "layout/footer",
-    "syntax",
-
-    "layout/forms",
-
-    "layout/page",
-    "layout/archive",
-    "layout/sidebar",
-    "layout/json_cv",
-    "layout/custom",
-
-    "vendor/font-awesome/fontawesome",
-    "vendor/font-awesome/solid",
-    "vendor/font-awesome/brands"
+    "site/reset",
+    "site/base",
+    "site/layout",
+    "site/components",
+    "site/home",
+    "site/syntax",
+    "site/utilities"
 ;

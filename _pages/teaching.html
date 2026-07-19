@@ -3,10 +3,17 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+description: "Teaching experience and course materials of Lorenzo Ravizzoni."
 ---
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% assign items = site.teaching | sort: "date" | reverse %}
+
+{% if items.size > 0 %}
+  {% for post in items %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% else %}
+  <p class="empty-state">Teaching experience and course materials will be listed here.</p>
+{% endif %}

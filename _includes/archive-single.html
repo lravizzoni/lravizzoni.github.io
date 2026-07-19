@@ -1,73 +1,44 @@
 {% include base_path %}
 
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
-{% endif %}
-
 {% if post.id %}
   {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+<article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
 
-    <h2 class="archive__item-title" itemprop="headline">
-
-      {% if post.paperurl %}
-        <a href="{{ post.paperurl }}">{{ title }}</a>
-        <a href="{{ post.paperurl }}" title="Download PDF">
-          <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-        </a>
-      {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}
-
-    </h2>
-
-    {% if post.collection == 'teaching' %}
-      <p>{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
-
-    {% elsif post.collection == 'publications' %}
-      <p><i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
-
-    {% elsif post.date %}
-      <p class="page__date">
-        <strong>Published:</strong>
-        <time datetime="{{ post.date | date_to_xmlschema }}">
-          {{ post.date | date: "%B %d, %Y" }}
-        </time>
-      </p>
+  <h3 class="archive__item-title" itemprop="headline">
+    {% if post.paperurl %}
+      <a href="{{ post.paperurl }}">{{ title }}</a>
+    {% else %}
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
     {% endif %}
+  </h3>
 
-    {% if post.citation %}
-      <p>{{ post.citation }}</p>
-    {% endif %}
+  {% if post.collection == 'teaching' %}
+    <p class="archive__item-meta">{{ post.type }}{% if post.venue %} &middot; {{ post.venue }}{% endif %}{% if post.date %} &middot; {{ post.date | date: "%Y" }}{% endif %}</p>
+  {% elsif post.collection == 'publications' %}
+    <p class="archive__item-meta">{% if post.venue %}<span itemprop="publisher">{{ post.venue }}</span>{% endif %}{% if post.date %} &middot; <time datetime="{{ post.date | date_to_xmlschema }}" itemprop="datePublished">{{ post.date | date: "%Y" }}</time>{% endif %}</p>
+  {% endif %}
 
-    <p>
+  {% if post.citation %}
+    <p class="archive__item-cite">{{ post.citation }}</p>
+  {% endif %}
 
-      {% if post.paperurl %}
-        <a href="{{ post.paperurl }}" class="btn btn--primary btn--small">PDF</a>
-      {% endif %}
+  {% if post.paperurl or post.slidesurl or post.bibtexurl %}
+  <p class="archive__item-actions">
+    {% if post.paperurl %}<a href="{{ post.paperurl }}" class="btn btn--small">{% include icons/file-pdf.svg %}<span>PDF</span></a>{% endif %}
+    {% if post.slidesurl %}<a href="{{ post.slidesurl }}" class="btn btn--small">Slides</a>{% endif %}
+    {% if post.bibtexurl %}<a href="{{ post.bibtexurl }}" class="btn btn--small">BibTeX</a>{% endif %}
+  </p>
+  {% endif %}
 
-      {% if post.slidesurl %}
-        <a href="{{ post.slidesurl }}" class="btn btn--inverse btn--small">Slides</a>
-      {% endif %}
+  {% if post.excerpt %}
+  <details class="archive__item-abstract">
+    <summary>Abstract</summary>
+    <div class="archive__item-abstract-body" itemprop="description">{{ post.excerpt | markdownify }}</div>
+  </details>
+  {% endif %}
 
-      {% if post.bibtexurl %}
-        <a href="{{ post.bibtexurl }}" class="btn btn--inverse btn--small">BibTeX</a>
-      {% endif %}
-
-    </p>
-
-    {% if post.excerpt %}
-      <p class="archive__item-excerpt" itemprop="description">
-        {{ post.excerpt | markdownify }}
-      </p>
-    {% endif %}
-
-  </article>
-</div>
+</article>
