@@ -14,7 +14,7 @@ redirect_from:
 <p class="hero__lead">I work at the intersection of economics and public policy. My research pairs reduced-form causal evidence with structural modelling &mdash; often drawing on behavioural science &mdash; to understand real-world problems in education, development, and political economy.</p>
 
 <section class="home-section" aria-labelledby="research-areas">
-  <h2 class="section-label" id="research-areas"><span class="section-label__index" aria-hidden="true">01</span> Research areas</h2>
+  <h2 class="section-label" id="research-areas">Research areas</h2>
   <ul class="field-tags">
     <li class="field-tag">Economics of Education</li>
     <li class="field-tag">Economics of Parenting</li>
@@ -25,7 +25,7 @@ redirect_from:
 </section>
 
 <section class="home-section" aria-labelledby="contact">
-  <h2 class="section-label" id="contact"><span class="section-label__index" aria-hidden="true">02</span> Contact</h2>
+  <h2 class="section-label" id="contact">Contact</h2>
   <ul class="hero__contact">
     {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
     {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Google&nbsp;Scholar</a></li>{% endif %}
