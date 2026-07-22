@@ -72,14 +72,8 @@
   padding: 0.28em 0.75em;
 }
 
-/* ----- Section headings with monospaced index (publications categories) -----
-   Auto-numbered via CSS counters so no Liquid index is needed. */
-.archive { counter-reset: section; }
+/* ----- Section headings (publications categories) ----- */
 .archive > h2 {
-  counter-increment: section;
-  display: flex;
-  align-items: baseline;
-  gap: 0.7em;
   font-family: var(--font-sans);
   font-size: var(--step-0);
   font-weight: 700;
@@ -91,14 +85,6 @@
   border-bottom: 1px solid var(--border);
 }
 .archive > h2:first-of-type { margin-top: var(--space-s); }
-.archive > h2::before {
-  content: counter(section, decimal-leading-zero);
-  font-family: var(--font-mono);
-  font-size: 0.82em;
-  font-weight: 400;
-  letter-spacing: 0;
-  color: var(--accent);
-}
 .archive > h2 + hr { display: none; }
 
 /* ----- Publication / teaching cards (left-accent list) ----- */

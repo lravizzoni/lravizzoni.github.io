@@ -55,8 +55,12 @@ em, i, cite { font-style: italic; }
 
 /* ----- Lists ----- */
 ul, ol { padding-left: 1.25em; }
-li + li { margin-top: 0.3em; }
-li > ul, li > ol { margin-top: 0.3em; margin-bottom: 0; }
+/* Prose-only item spacing (kept out of reset/flex lists: nav, footer,
+   contact, tags, sidebar) so it doesn't offset flex row items. */
+.page__content li + li,
+.archive__item-abstract-body li + li { margin-top: 0.3em; }
+.page__content li > ul, .page__content li > ol,
+.archive__item-abstract-body li > ul, .archive__item-abstract-body li > ol { margin-top: 0.3em; margin-bottom: 0; }
 
 /* ----- Blockquote ----- */
 blockquote {
