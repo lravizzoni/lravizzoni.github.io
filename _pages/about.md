@@ -1,7 +1,7 @@
 ---
 layout: home
 permalink: /
-description: "Lorenzo Ravizzoni is an applied microeconomist and Economics PhD candidate at Duke University, working on the economics of education, development, and political economy."
+description: "Lorenzo Ravizzoni is an applied microeconomist and Economics PhD candidate at Duke University, working on the economics of education, parenting, development and norms."
 redirect_from:
   - /about/
   - /about.html
@@ -11,16 +11,16 @@ redirect_from:
 
 <p class="hero__meta">Applied microeconomist &middot; PhD candidate in Economics, <a href="https://econ.duke.edu/">Duke University</a></p>
 
-<p class="hero__lead">I work at the intersection of economics and public policy. My research pairs reduced-form causal evidence with structural modelling &mdash; often drawing on behavioural science &mdash; to understand real-world problems in education, development, and political economy.</p>
+<p class="hero__lead">I work at the intersection of economics and public policy to understand and tackle real-world problems. My research pairs reduced-form causal evidence with structural modelling &mdash; often drawing on behavioural science &mdash; and utilizes both administrative data and field work.
 
 <section class="home-section" aria-labelledby="research-areas">
   <h2 class="section-label" id="research-areas">Research areas</h2>
   <ul class="field-tags">
     <li class="field-tag">Economics of Education</li>
     <li class="field-tag">Economics of Parenting</li>
+    <li class="field-tag">Family Economics</li>
     <li class="field-tag">Development Economics</li>
-    <li class="field-tag">Political Economy</li>
-    <li class="field-tag">Culture, Religion &amp; Norms</li>
+    <li class="field-tag">Cultural &amp; Social Norms</li>
   </ul>
 </section>
 
